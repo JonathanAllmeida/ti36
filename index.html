@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link para o css  -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Icone do site  -->
+    <link rel="shortcut icon" href="./assets/img/logoTi36.png" type="image/x-icon">
+
+    <!-- Link da font montserrat do google fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+        
+    <!-- Link do boxIcons  -->
+    
+    <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <!-- Filled Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+    <!-- Brand Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+
+    <!-- Link da CDN do swiper  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+
+    <title>TI - 36</title>
+</head>
+
+<body>
+
+    <!-- header>.container>img+nav>a*4 -->
+    <header>
+        <div class="container">
+            <img src="./assets/img/logoTi36.png" alt="">
+            <nav>
+                <a href="">Home</a>
+                <a href="">Serviços </a>
+                <a href="">Agências </a>
+                <a href="">Contato </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- section#home>.container>.home-txt+figure -->
+        <section id="home">
+
+            <div class="container">
+
+                <div class="home-txt">
+                    <h1>TI - 36 <span id="autodigit"></span></h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum provident earum recusandae vel
+                        perspiciatis natus voluptatibus amet nulla, est beatae.</p>
+                    <a href="">
+                        <button> Ver Mais </button>
+                    </a>
+                </div>
+
+
+                <figure>
+                    <img src="./assets/img/logoTi36.png" alt="">
+
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- section#agencias>h2.titulo+.container -->
+
+
+        <section id="agencias">
+            <h2 class="titulo">Agências
+                <hr>
+
+            </h2>
+            <div class="container">
+
+                <swiper-container class="mySwiper" init="false">
+
+                    <!-- Agência ALLEH STUDIOS -->
+                    <swiper-slide class="card-agencia" id="aleStudios">
+
+                        <img src="./assets/img/logoAleStudios.png" alt="">
+
+                        <h3>ALEEH STUDIOS</h3>
+
+                        <a href="">
+                            <button>
+                                Ver mais
+                            </button>
+                        </a>
+
+                    </swiper-slide>
+
+                    <!-- Agencia C3 TECH -->
+                    <swiper-slide class="card-agencia" id="c3Tech">
+
+                        <img src="./assets/img/logoC3Tech.png " alt="">
+
+                        <h3>C3 TECH</h3>
+
+                        <a href="">
+                            <button>
+                                Ver mais
+                            </button>
+                        </a>
+
+                    </swiper-slide>
+
+                    <!-- Agencia novoPixel -->
+
+                    <swiper-slide class="card-agencia" id="novoPixel">
+
+                        <img src="./assets/img/logoNovoPixel.png">
+
+                        <h3>Novo Pixel</h3>
+
+                        <a href="">
+                            <button>
+                                Ver mais
+                            </button>
+                        </a>
+
+                    </swiper-slide>
+
+                    <!-- Agência TechFire -->
+                    <swiper-slide class="card-agencia" id="techFire">
+
+                        <img src="./assets/img/logoTechFire.png">
+
+                        <h3>Tech Fire</h3>
+
+                        <a href="">
+                            <button>
+                                Ver mais
+                            </button>
+                        </a>
+
+                    </swiper-slide>
+
+                    <!-- Agência TecNew -->
+                    <swiper-slide class="card-agencia" id="TecNew">
+
+                        <img src="./assets/img/logoTecNew.png">
+
+                        <h3>Tec New</h3>
+
+                        <a href="">
+                            <button>
+                                Ver mais
+                            </button>
+                        </a>
+
+                    </swiper-slide>
+
+                    <!-- Agência Tk -->
+                    <swiper-slide class="card-agencia" id="thinKode">
+
+                        <img src="./assets/img/logoTk.jpg">
+
+                        <h3>ThinKode</h3>
+
+                        <a href="">
+                            <button>
+                                Ver mais
+                            </button>
+                        </a>
+
+                    </swiper-slide>
+
+                    <!-- Agência LiveScreen -->
+                    <swiper-slide class="card-agencia" id="liveScreen">
+
+                        <img src="./assets/img/LiveScreen.jpg">
+
+                        <h3>Live Screen</h3>
+
+                        <a href="">
+                            <button>
+                                Ver mais
+                            </button>
+                        </a>
+
+                    </swiper-slide>
+
+
+                </swiper-container>
+
+
+
+
+            </div>
+        </section>
+
+        <!-- section#sobre>h2.titulo+.container>figure+.sobre-txt -->
+        <section id="sobre">
+            <h2 class="titulo">Sobre Nós
+                <hr>
+            </h2>
+            <div class="container">
+                <figure>
+
+                    <img src="https://vidroimpresso.com.br/imagens/noticias/setor-vidreiro/convivencia-e-integracao-vidro1.png"
+                        alt="">
+
+                </figure>
+
+                <div class="sobre-txt">
+                    <h3>Técnico em Informática
+                        <hr>
+                    </h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, exercitationem hic. Debitis
+                        perferendis saepe obcaecati architecto inventore aliquid mollitia pariatur corporis laborum
+                        magni et officia adipisci rem aspernatur doloremque maxime, quibusdam minus. Voluptas, animi
+                        consequuntur. Cum sapiente facilis cupiditate debitis, reprehenderit voluptatum earum et, eius
+                        corrupti ipsa eos blanditiis eaque.</p>
+
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+    </main>
+
+    <footer>
+        <!-- .container>.footer-logo+.footer-icons -->
+        <div class="container">
+            <div class="footer-logo">
+                <img src="./assets/img/logoTi36.png" alt="">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, debitis rem. Ex!</p>
+            </div>
+            <div class="footer-icons">
+                <h3>Redes sociais</h3>
+                <div class="icons">
+
+                    <i class="bx bxl-instagram"></i>
+                    <i class="bx bxl-facebook"></i>
+                    <i class="bx bxl-twitter"></i>
+
+                </div>
+
+            </div>
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- Link do script do Swiper  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+    <!-- Link do script do carrosel -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-element-bundle.min.js"></script>
+
+
+
+
+
+
+    <!-- Link para o meu script  -->
+    <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
